@@ -7,6 +7,7 @@ Getting Started with SPGo
 ## Help Topics
 ### General
 * SPGo.json configuration options
+* Synchronizing files with SharePoint
 
 ### Authentication
 * Digest (Office365)
