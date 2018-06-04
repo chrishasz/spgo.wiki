@@ -2,7 +2,7 @@
 
 SPGo was created to make building SharePoint web and branding solutions easier.
 
-Getting Started with SPGo
+[Getting Started with SPGo](https://github.com/readysitego/spgo/wiki/Getting-Started-with-SPGo)
 
 ## Help Topics
 ### General
