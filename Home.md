@@ -10,8 +10,8 @@ SPGo was created to make building SharePoint web and branding solutions easier. 
 * [Synchronizing Files with SharePoint](https://github.com/readysitego/spgo/wiki/Synchronizing-Files-with-SharePoint)
 
 ### Authentication
-* [Digest (Office365)](https://github.com/readysitego/spgo/wiki/Authentication/Digest-Authentication)
-* [Forms](https://github.com/readysitego/spgo/wiki/Authentication/Forms-Authentication)
+* [Digest (Office365)](https://github.com/readysitego/spgo/wiki/ADFS-Authentication)
+* [Forms](https://github.com/readysitego/spgo/wiki/Forms-Authentication)
 * [NTLM v1 (most on-premise installations)](https://github.com/readysitego/spgo/wiki/Authentication/NTLM-Authentication)
 * [NTLM v1 + wwwAuth](https://github.com/readysitego/spgo/wiki/Authentication/NTLM-www-Authentication)
 * [ADFS](https://github.com/readysitego/spgo/wiki/Authentication/ADFS-Authentication)
