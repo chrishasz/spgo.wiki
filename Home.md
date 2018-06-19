@@ -36,4 +36,4 @@ SPGo was created to make building SharePoint web and branding solutions easier. 
 * [GitHub integration](https://github.com/readysitego/spgo/wiki/Github-Integration)
 
 ## Getting in touch
-###Feature requests
+### Feature requests
