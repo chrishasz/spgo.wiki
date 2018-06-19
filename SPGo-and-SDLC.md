@@ -1,4 +1,4 @@
-Building SharePoint solutions with VSCode and SPGo follows common practices for software development. Generally, code is authored directly against development instances of SharePoint only. Code deployments to PPE and Production environments should be automated as much as possible using tools such as gulp and supporting libraries like [spsave](https://spsave)
+Building SharePoint solutions with VSCode and SPGo follows common practices for software development. Generally, code is authored directly against development instances of SharePoint only. Code deployments to PPE and Production environments should be automated as much as possible using tools such as gulp and supporting libraries like [spsave](https://www.npmjs.com/package/spsave) ([GitHub](https://github.com/s-KaiNet/spsave))
 
 ## Development Environment
 Working in a development environment with SPGo is similar to using other IDEs such as SharePoint designer. Code is authored in VSCode with SPGo, and either automatically or manually published to SharePoint. The major difference is that all files will also live on your local host so that they can be committed to source control.
