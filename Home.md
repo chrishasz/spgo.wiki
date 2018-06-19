@@ -12,23 +12,23 @@ SPGo was created to make building SharePoint web and branding solutions easier. 
 ### Authentication
 * [Digest (Office365)](https://github.com/readysitego/spgo/wiki/ADFS-Authentication)
 * [Forms](https://github.com/readysitego/spgo/wiki/Forms-Authentication)
-* [NTLM v1 (most on-premise installations)](https://github.com/readysitego/spgo/wiki/Authentication/NTLM-Authentication)
-* [NTLM v1 + wwwAuth](https://github.com/readysitego/spgo/wiki/Authentication/NTLM-www-Authentication)
-* [ADFS](https://github.com/readysitego/spgo/wiki/Authentication/ADFS-Authentication)
-* [Two-Factor](https://github.com/readysitego/spgo/wiki/Authentication/Two-Factor-Authentication)
+* [NTLM v1 (most on-premise installations)](https://github.com/readysitego/spgo/wiki/NTLM-Authentication)
+* [NTLM v1 + wwwAuth](https://github.com/readysitego/spgo/wiki/NTLM-www-Authentication)
+* [ADFS](https://github.com/readysitego/spgo/wiki/ADFS-Authentication)
+* [Two-Factor](https://github.com/readysitego/spgo/wiki/Two-Factor-Authentication)
 
 ### Commands
-* [Check out a file](https://github.com/readysitego/spgo/wiki/Commands/Check-Out-File)
-* [Compare file with server](https://github.com/readysitego/spgo/wiki/Commands/Compare-With-Server)
-* [Configure workspace](https://github.com/readysitego/spgo/wiki/Commands/Configure-Workspace)
-* [Delete file from server](https://github.com/readysitego/spgo/wiki/Commands/Delete-File)
-* [Discard checkout](https://github.com/readysitego/spgo/wiki/Commands/Discard-Checkout)
-* [Populate workspace](https://github.com/readysitego/spgo/wiki/Commands/Populate-Workspace)
-* [Publish workspace](https://github.com/readysitego/spgo/wiki/Commands/Publish-Workspace)
-* [Publish a file](https://github.com/readysitego/spgo/wiki/Commands/Publish-File)
-* [Manually reload SPGo configuration](https://github.com/readysitego/spgo/wiki/Commands/Reload-Configuration)
-* [Reset credentials](https://github.com/readysitego/spgo/wiki/Commands/Reset-Credentials)
-* [Retrieve folder](https://github.com/readysitego/spgo/wiki/Commands/Retrieve-Folder)
+* [Check out a file](https://github.com/readysitego/spgo/wiki/Check-Out-File)
+* [Compare file with server](https://github.com/readysitego/spgo/wiki/Compare-With-Server)
+* [Configure workspace](https://github.com/readysitego/spgo/wiki/Configure-Workspace)
+* [Delete file from server](https://github.com/readysitego/spgo/wiki/Delete-File)
+* [Discard checkout](https://github.com/readysitego/spgo/wiki/Discard-Checkout)
+* [Populate workspace](https://github.com/readysitego/spgo/wiki/Populate-Workspace)
+* [Publish workspace](https://github.com/readysitego/spgo/wiki/Publish-Workspace)
+* [Publish a file](https://github.com/readysitego/spgo/wiki/Publish-File)
+* [Manually reload SPGo configuration](https://github.com/readysitego/spgo/wiki/Reload-Configuration)
+* [Reset credentials](https://github.com/readysitego/spgo/wiki/Reset-Credentials)
+* [Retrieve folder](https://github.com/readysitego/spgo/wiki/Retrieve-Folder)
 
 ### Advanced Topics
 * Upload only specific files
