@@ -8,7 +8,8 @@ Options:
 * NTLM V1
 * Forms
 * ADFS
-Read more: [Authentication Types](https://github.com/readysitego/spgo/wiki/home#Authentication Types)
+
+Read more: [Authentication Types](https://github.com/readysitego/spgo/wiki#authentication)
 
 ## authenticationDetails
 When using ADFS Authentication, you will need to specify additional details in this node describing the ADFS url and relaying party.
