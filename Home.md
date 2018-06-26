@@ -25,7 +25,8 @@ SPGo was created to make building SharePoint web and branding solutions easier. 
 * [Discard checkout](https://github.com/readysitego/spgo/wiki/Discard-Checkout)
 * [Populate workspace](https://github.com/readysitego/spgo/wiki/Populate-Workspace)
 * [Publish workspace](https://github.com/readysitego/spgo/wiki/Publish-Workspace)
-* [Publish a file](https://github.com/readysitego/spgo/wiki/Publish-File)
+* [Publish a Major Version of a file](https://github.com/readysitego/spgo/wiki/Publish-Major-File)
+* [Publish a Minor Version of a file](https://github.com/readysitego/spgo/wiki/Publish-Minor-File)
 * [Manually reload SPGo configuration](https://github.com/readysitego/spgo/wiki/Reload-Configuration)
 * [Reset credentials](https://github.com/readysitego/spgo/wiki/Reset-Credentials)
 * [Retrieve folder](https://github.com/readysitego/spgo/wiki/Retrieve-Folder)
@@ -36,4 +37,11 @@ SPGo was created to make building SharePoint web and branding solutions easier. 
 * [GitHub integration](https://github.com/readysitego/spgo/wiki/Github-Integration)
 
 ## Getting in touch
+Write an email, create an issue on git, @ us on twitter or request support via Stack Overflow. Any way you choose, we embrace feedback and want to hear from you. Here's how to get a hold of us:
+
+* Tweet us: [@readysitego](https://twitter.com/ReadySiteGo)
+* Request a feature: [Github/ReadySiteGo](https://github.com/readysitego/spgo/issues)
+* Ask for help on [Stack Overflow](https://stackoverflow.com/): #SPGo
+* Send us an email: [SPGo@sitego.co](mailto:spgo@sitego.co)
+
 ### Feature requests
