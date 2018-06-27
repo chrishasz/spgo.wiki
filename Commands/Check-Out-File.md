@@ -5,7 +5,7 @@
 ## Description
 This command will check out a file from sharepoint under the current user identity used in Visual Studio Code.
 
-### Available from
+## Available from
 * Hotkey: <alt>+<shift>+<c>
 * File Explorer Context Menu
 * Visual Studio Code Command Window

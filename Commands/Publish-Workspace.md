@@ -10,6 +10,6 @@ _note: A default publishing message can be set using the `checkInMessage` parame
 ### Advanced Usage
 Upload only minified files using glob notation in the `publishWorkspaceGlobPattern` parameter. [Instructions here](https://upload-minified).
 
-### Available from
+## Available from
 * File Explorer Context Menu
 * Visual Studio Code Command Window

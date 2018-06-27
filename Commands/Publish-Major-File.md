@@ -14,7 +14,7 @@ _note: A default publishing message can be set using the `checkInMessage` parame
 ### Advanced Usage
 You can publish an entire folder at once, by left-clicking on the folder in the Visual Studio Code Explorer window and executing the `SPGo: Publish a major version of the current file` command.
 
-### Available from
+## Available from
 * Hotkey: <alt>+<shift>+<p>
 * File Explorer Context Menu
 * Visual Studio Code Command Window

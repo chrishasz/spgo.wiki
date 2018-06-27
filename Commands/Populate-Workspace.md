@@ -7,5 +7,5 @@ Populate your local workspace from the latest on the server. Use the `remoteFold
 
 _note: This command *will* overwrite any local changes._
 
-### Available from
+## Available from
 * Visual Studio Code Command Window

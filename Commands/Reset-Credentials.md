@@ -7,5 +7,5 @@ Immediately invalidate the currently stored credentials and prompt the user to r
 
 _note: if the user enters invalid credentials, they will be prompted again the next time SPGo attempts to connect to SharePoint to perform an action._
 
-### Available from
+## Available from
 * Visual Studio Code Command Window
